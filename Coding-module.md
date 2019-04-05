@@ -10,7 +10,7 @@ If execution takes more than 60 seconds, it will be aborted and the output will 
 
 **Usage:** `do run <language> [--wrapped] [--stats] <code>`
 
-* `language` is the language's name the code shall be executed with
+* `language` is the language's name the code shall be executed with.
 * `code` is the code to execute
 
 <details>
@@ -107,4 +107,57 @@ in the chat, and instead the bot will generate a new hastebin containing the out
 
 </details>
 
+### `reference`
+
+Returns element reference from given language
+
+**Usage:** `do reference <language> <query>`
+
+* <language> Is the language you wish to search
+* <query> Is what you wish to search for
+
+**Aliases:** `ref`
+<details>
+<summary>Example</summary>
+
+![html5](https://cdn.discordapp.com/attachments/497814116514398208/563597638608355329/unknown.png)
+
+</details>
+
+There are many references available, see `list` command.
+
+### `documentation`
+
+Search for related links in the docs
+
+**Usage:** `do reference <language> <query>`
+
+* <language> Is the language you wish to search
+* <query> Is what you wish to search for
+
+**Aliases:** `ref`
+<details>
+<summary>Example</summary>
+
+![doc](https://cdn.discordapp.com/attachments/497814116514398208/563599322160300042/unknown.png)
+
+</details>
+
+There are many documenattions available, see `list` command.
+
+### `man`
+
+Returns a page from the (mostly Debian) manual, through [man.cx][man]
+
+**Usage:** `do man <page>`
+
+* <page> Is the name of the page
+<details>
+<summary>Example</summary>
+
+![man](https://cdn.discordapp.com/attachments/497814116514398208/563600149226455040/unknown.png)
+
+</details>
+
 [tio]: https://tio.run/
+[man]: https://man.cx/
