@@ -113,8 +113,8 @@ Returns element reference from given language
 
 **Usage:** `do reference <language> <query>`
 
-* <language> Is the language you wish to search
-* <query> Is what you wish to search for
+* <language> is the language you wish to search
+* <query> is what you wish to search for
 
 **Aliases:** `ref`
 <details>
@@ -132,8 +132,8 @@ Search for related links in the docs
 
 **Usage:** `do reference <language> <query>`
 
-* <language> Is the language you wish to search
-* <query> Is what you wish to search for
+* <language> is the language you wish to search
+* <query> is what you wish to search for
 
 **Aliases:** `ref`
 <details>
@@ -151,11 +151,47 @@ Returns a page from the (mostly Debian) manual, through [man.cx][man]
 
 **Usage:** `do man <page>`
 
-* <page> Is the name of the page
+* <page> is the name of the page
 <details>
 <summary>Example</summary>
 
 ![man](https://cdn.discordapp.com/attachments/497814116514398208/563600149226455040/unknown.png)
+
+</details>
+
+### `stack`
+
+Queries given StackExchange website and gives you top results
+
+**Usage:** `do stack <siteName> <query>`
+
+* <siteName> is the name of the website. **Case-sensitive**
+* <query> is the words you wish to search for
+<details>
+<summary>Example</summary>
+
+![stack](https://cdn.discordapp.com/attachments/497814116514398208/565256746768007180/unknown.png)
+
+</details>
+
+### `list`
+
+Lists available choices for other commands
+
+**Usage:** `do list [topic]`
+
+* [topic] is the optional topic to list. The available topics are listed when `topic` isn't provided
+<details>
+<summary>The topics</summary>
+
+![list](https://cdn.discordapp.com/attachments/497814116514398208/565258698537041923/unknown.png)
+
+</details>
+
+<details>
+<summary>Example</summary>
+
+![list_references](https://cdn.discordapp.com/attachments/497814116514398208/565258111301189642/unknown.png)
 
 </details>
 
