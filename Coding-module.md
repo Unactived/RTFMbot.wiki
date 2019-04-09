@@ -184,7 +184,7 @@ Lists available choices for other commands
 <details>
 <summary>The topics</summary>
 
-![list](https://cdn.discordapp.com/attachments/497814116514398208/565258698537041923/unknown.png)
+![list](https://cdn.discordapp.com/attachments/445674228046364712/565262866274582528/unknown.png)
 
 </details>
 
