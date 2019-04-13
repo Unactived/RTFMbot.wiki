@@ -18,11 +18,11 @@ There are currently 3 modules of commands.
 
 ### Modules
 
-* Coding
+* [[Coding|Coding module]]
 > Commands directly related to programming.
-* Misc
+* [[Misc|Misc module]]
 > Commands that do not fit elsewhere, often about the bot itself.
-* Tools
+* [[Tools|Tools module]]
 > Small helpful tools, not always related to programming.
 
 
