@@ -16,17 +16,17 @@ If execution takes more than 60 seconds, it will be aborted and the output will 
 <details>
 <summary>Basic example</summary>
 
-![basic example](https://cdn.discordapp.com/attachments/497814116514398208/563430724011556939/unknown.png)
+![basic example](https://i.imgur.com/wjekqDq.png)
 
 </details>
 
-The ❌ allows you to delete the bot's output **under 60 seconds**. Useful to remove a useless syntax error.
+The :wastebasket: allows you to delete the bot's output **under 60 seconds**. Useful to remove a useless syntax error.
 
 Of course you can use markdown's code blocks, with or without syntax coloration.
 <details>
 <summary>Example</summary>
 
-![codeblocks](https://cdn.discordapp.com/attachments/497814116514398208/563434327195779093/unknown.png)
+![codeblocks](https://i.imgur.com/4TjTMoW.png)
 
 </details>
 
@@ -36,7 +36,7 @@ in the codeblock's language hint.*
 <details>
 <summary>Example</summary>
 
-![coloration](https://cdn.discordapp.com/attachments/497814116514398208/563435337561407510/unknown.png)
+![coloration](https://i.imgur.com/zJGoGfv.png)
 
 </details>
 
@@ -46,7 +46,7 @@ isn't taken in account*
 <details>
 <summary>Example</summary>
 
-![hastebin](https://cdn.discordapp.com/attachments/497814116514398208/563449864336441364/unknown.png)
+![hastebin](https://i.imgur.com/BmszN5Y.png)
 
 </details>
 
@@ -55,7 +55,7 @@ You can also provide your code in a single file uploaded along the message. Note
 <details>
 <summary>Example</summary>
 
-![file](https://cdn.discordapp.com/attachments/497814116514398208/563449037051920384/unknown.png)
+![file](https://i.imgur.com/kxKVzQ2.png)
 
 </details>
 
@@ -66,7 +66,7 @@ a `link=` tag at the end, else uses the message the usual way.
 <details>
 <summary>Example</summary>
 
-![stats](https://cdn.discordapp.com/attachments/497814116514398208/563438300820406292/unknown.png)
+![stats](https://i.imgur.com/nc5jTLg.png)
 
 </details>
 
@@ -75,7 +75,7 @@ It is only available for a few languages, see `list` command.
 <details>
 <summary>Example</summary>
 
-![wrapped](https://cdn.discordapp.com/attachments/497814116514398208/563442047046909982/unknown.png)
+![wrapped](https://i.imgur.com/2acBNyT.png)
 
 </details>
 
@@ -86,7 +86,7 @@ the one of these, and after a space what you need between \`\`
 <details>
 <summary>Example</summary>
 
-![compiler](https://cdn.discordapp.com/attachments/497814116514398208/563452582043844627/unknown.png)
+![compiler](https://i.imgur.com/4MyoDUh.png)
 
 </details>
 
@@ -94,7 +94,7 @@ The same way, you can use multiple inputs, resolved in order
 <details>
 <summary>Example</summary>
 
-![inputs](https://cdn.discordapp.com/attachments/497814116514398208/563593765579915266/unknown.png)
+![inputs](https://i.imgur.com/CvjNgMe.png)
 
 </details>
 
@@ -103,7 +103,7 @@ in the chat, and instead the bot will generate a new hastebin containing the out
 <details>
 <summary>Example</summary>
 
-![spam](https://cdn.discordapp.com/attachments/497814116514398208/563445734297567250/unknown.png)
+![spam](https://i.imgur.com/u4U4QWq.png)
 
 </details>
 
