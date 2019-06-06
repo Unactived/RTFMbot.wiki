@@ -40,8 +40,8 @@ in the codeblock's language hint.*
 
 </details>
 
-You can also provide your code with a public hastebin link (useful if it's longer than 2,000 characters);
-ending your command with `link=<hastebin link>`. **No spaces around `=`**. *The extension of the hastebin
+You can also provide your code with a public hastebin or Github gist link (useful if it's longer than 2,000 characters);
+ending your command with `link=<link>`. **No spaces around `=`**. *The extension of the hastebin
 isn't taken in account*
 <details>
 <summary>Example</summary>
